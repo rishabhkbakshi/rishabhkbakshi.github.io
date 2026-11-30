@@ -66,22 +66,8 @@
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1976d2">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-V36C9S3K6Q"></script>
+  <script src="/redirect-handler.js" data-mode="fallback"></script>
   <script>
-    (function () {
-      const path =
-        window.location.pathname +
-        window.location.search +
-        window.location.hash;
-
-      if (path !== '/' && path !== '') {
-        window.location.replace(
-          '/?redirect=' +
-          encodeURIComponent(path)
-        );
-      } else {
-        window.location.replace('/');
-      }
-    })();
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
 
