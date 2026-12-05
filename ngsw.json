@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1796463379523,
+  "timestamp": 1796463908237,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main.4222516afe0ad3f4.js",
+        "/main.485326004741a651.js",
         "/manifest.webmanifest",
         "/polyfills.830e860ec478c3ed.js",
         "/redirect-handler.js",
@@ -214,8 +214,8 @@
     "/assets/images/yaashi.webp": "8119179dccf7e06f947f9889b3f68f140d71d521",
     "/assets/videos/maa-message.mp4": "66e6002e9941de3e018a92428b98844db73d3a05",
     "/favicon.ico": "22f6a4a3bcaafafb0254e0f2fa4ceb89e505e8b2",
-    "/index.html": "2f166b3d3d77b4b413f8c64149e0e0d5d6d287d9",
-    "/main.4222516afe0ad3f4.js": "6495590492228c53ca7467f4cb4ac8ab2a1c36e0",
+    "/index.html": "1cdcd25bd39abc933db74766a723e6ff0db5b32d",
+    "/main.485326004741a651.js": "6b5ae357d18dbbbf8c5493df78b3b5cdd59f13bd",
     "/manifest.webmanifest": "662773f5cae1c5ae0b395bd5b7dcc6359abe5bf9",
     "/polyfills.830e860ec478c3ed.js": "d1574acd0c264c8a4a471a29af45ad3702dc80d3",
     "/redirect-handler.js": "0459e424debf96e520451617af0791a169ef6f74",
