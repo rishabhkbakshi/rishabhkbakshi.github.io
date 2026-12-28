@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798469365034,
+  "timestamp": 1798471612372,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -13,7 +13,7 @@
       "urls": [
         "/favicon.ico",
         "/index.html",
-        "/main.c20280e5452ca49a.js",
+        "/main.2f606cc2d06216b8.js",
         "/manifest.webmanifest",
         "/polyfills.830e860ec478c3ed.js",
         "/redirect-handler.js",
@@ -218,8 +218,8 @@
     "/assets/qa-docs/Bakshi_Parivar_v3.8_Release_Quality_Register.xlsx": "ff361e79bf6407349bbe9b5cbce6fd65d03e7bed",
     "/assets/videos/maa-message.mp4": "66e6002e9941de3e018a92428b98844db73d3a05",
     "/favicon.ico": "22f6a4a3bcaafafb0254e0f2fa4ceb89e505e8b2",
-    "/index.html": "bf433bf1e9c8ee84affe968b2a2ad4bc6a5616ab",
-    "/main.c20280e5452ca49a.js": "e62234ce3f32526dd47e0567a94f5693758114d2",
+    "/index.html": "f688851d7a5333157ea40666d13a7e1bdde6517e",
+    "/main.2f606cc2d06216b8.js": "805f547d5c39a3572844acc6f5c6ac76149bab2e",
     "/manifest.webmanifest": "00771c9e6545db6342f228be4d4db6b95b9ba0ea",
     "/polyfills.830e860ec478c3ed.js": "d1574acd0c264c8a4a471a29af45ad3702dc80d3",
     "/redirect-handler.js": "0459e424debf96e520451617af0791a169ef6f74",
