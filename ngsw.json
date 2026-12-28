@@ -1,6 +1,6 @@
 {
   "configVersion": 1,
-  "timestamp": 1798445854023,
+  "timestamp": 1798446546491,
   "index": "/index.html",
   "assetGroups": [
     {
@@ -110,6 +110,8 @@
         "/assets/images/virendra.webp",
         "/assets/images/vivek.webp",
         "/assets/images/yaashi.webp",
+        "/assets/qa-docs/Bakshi_Parivar_v3.8_QA_Test_Scope_.docx",
+        "/assets/qa-docs/Bakshi_Parivar_v3.8_Release_Quality_Register.xlsx",
         "/assets/videos/maa-message.mp4"
       ],
       "patterns": []
@@ -212,6 +214,8 @@
     "/assets/images/virendra.webp": "db6404ff4b16e0ea0dffc57e7cc6d5f29878f6de",
     "/assets/images/vivek.webp": "ade5fe3b2f3ca743ccddc2401d67a3db0d47d6c4",
     "/assets/images/yaashi.webp": "8119179dccf7e06f947f9889b3f68f140d71d521",
+    "/assets/qa-docs/Bakshi_Parivar_v3.8_QA_Test_Scope_.docx": "9c41a624a4b815a244470976fed7c3e57cd0b1fb",
+    "/assets/qa-docs/Bakshi_Parivar_v3.8_Release_Quality_Register.xlsx": "ff361e79bf6407349bbe9b5cbce6fd65d03e7bed",
     "/assets/videos/maa-message.mp4": "66e6002e9941de3e018a92428b98844db73d3a05",
     "/favicon.ico": "22f6a4a3bcaafafb0254e0f2fa4ceb89e505e8b2",
     "/index.html": "51184b6f477f77cd5108f0eda540cb03a77c8091",
